@@ -1,199 +1,342 @@
-<div align="center">
+<div align="center" id="top">
 
 <br/>
 
 <img src="./Pulse%20Metallic%20Icon.png" alt="BCA Syllabus Tracker Pulse Logo" width="125" />
 
-# BCA SYLLABUS TRACKER
+<h1><b>BCA &nbsp; SYLLABUS &nbsp; TRACKER</b></h1>
+
 ### `PRSU PRAYAGRAJ • NEP 2026–27 EDITION`
 
-**ARCHITECTED BY [RAVINDRA YADAV](https://github.com) &bull; RELEASED DECEMBER 2026**
+**Created by [Ravindra Yadav](https://github.com/ravindra-io) &bull; Released December 2026**
 
-*A dark obsidian, distraction-free Android command center engineered for PRSU BCA semesters.*
+*A clean, dark-mode, 100% offline Android app built to help PRSU BCA students track their syllabus, protect PYQs, and predict SGPA without distractions.*
 
 <br/>
 
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Direct Download APK" />
+<a href="https://github.com/ravindra-io/Bca-syllabus-tracker-prsu/releases/download/v1.0.0/BCA-Syllabus-Tracker-v1.0.apk">
+  <img src="https://img.shields.io/badge/DOWNLOAD_APK-24.68_MB-FFFFFF?style=for-the-badge&logo=android&logoColor=000000&labelColor=000000" alt="Download APK" />
 </a>
 &nbsp;
-<img src="https://shields.io" alt="Release v1.0.0" />
+<a href="https://github.com/ravindra-io/Bca-syllabus-tracker-prsu/releases">
+  <img src="https://img.shields.io/badge/RELEASE-v1.0.0-1A1A1A?style=for-the-badge&labelColor=000000" alt="Release v1.0.0" />
+</a>
 &nbsp;
-<img src="https://shields.io" alt="NEP 2026-27" />
+<img src="https://img.shields.io/badge/SYLLABUS-NEP_2026--27-1A1A1A?style=for-the-badge&labelColor=000000" alt="NEP 2026-27" />
 &nbsp;
-<img src="https://shields.io" alt="Offline First" />
+<img src="https://img.shields.io/badge/MODE-100%25_OFFLINE-1A1A1A?style=for-the-badge&labelColor=000000" alt="100% Offline" />
 
 <br/><br/>
 
 [English](README.md) &nbsp;|&nbsp; [हिंदी में पढ़ें](README.hi.md)
 
+<br/>
+
+<!-- QUICK NAVIGATION BAR -->
+<table>
+  <tr>
+    <td align="center"><a href="#why-this-app"><b>Why This App</b></a></td>
+    <td align="center"><a href="#core-features"><b>Core Features</b></a></td>
+    <td align="center"><a href="#app-screenshots--walkthrough"><b>Screenshots</b></a></td>
+    <td align="center"><a href="#how-to-use-this-app"><b>How to Use</b></a></td>
+    <td align="center"><a href="#download--installation"><b>Download</b></a></td>
+    <td align="center"><a href="#tech-stack"><b>Tech Stack</b></a></td>
+    <td align="center"><a href="#faq"><b>FAQ</b></a></td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- QUICK STATS BAR -->
+<table>
+  <tr>
+    <td align="center" width="120"><b>6</b><br/>Semesters</td>
+    <td align="center" width="120"><b>28</b><br/>Subjects</td>
+    <td align="center" width="120"><b>140</b><br/>Units</td>
+    <td align="center" width="120"><b>1,089</b><br/>Topics</td>
+    <td align="center" width="120"><b>82</b><br/>Total Credits</td>
+  </tr>
+</table>
+
 </div>
 
 ---
 
-## THE VISION & CURRICULUM SCOPE
+## About the App
 
-Built specifically for students of **Prof. Rajendra Singh (Rajju Bhaiya) University (PRSU), Prayagraj** navigating the **NEP 2026–27 BCA curriculum**.
+Built specifically for students of **Prof. Rajendra Singh (Rajju Bhaiya) University (PRSU), Prayagraj** following the **NEP 2026–27 BCA curriculum**.
 
-* **Complete 6-Semester Syllabus:** Pre-loaded with the official structure for **all 6 semesters — 28 Subjects &bull; 140 Units &bull; 1,089 Topics &bull; 82 Credits**. Every topic begins cleanly at `0%` with zero pre-filled dummy data.
-* **Curriculum Validity (`W.E.F. 2026–27`):** Valid and synced across the active NEP 2026–27 curriculum cycle.
-* **Zero Ads & Zero Telemetry:** No login walls, no advertisements, and no scattered WhatsApp PDFs—your progress stays strictly private on your device.
+* **Complete 6-Semester Syllabus:** Pre-loaded with the official structure for all 6 semesters. Every topic starts cleanly at `0%` with no dummy data.
+* **Valid for NEP 2026–27:** Aligned with the active `W.E.F. 2026–27` university syllabus cycle.
+* **No Ads, No Login, No Tracking:** Everything stays strictly on your phone. No internet connection is required for daily study tracking.
 
 ---
 
-## CORE ARCHITECTURE & MODULES
+## Why This App?
+
+| Normal Routine (PDFs & Phone Gallery) | BCA Syllabus Tracker |
+| :--- | :--- |
+| You have to manually check syllabus PDFs or notebooks to see what is done and what is left. | Every Subject, Unit, and Topic has a clear `To-Do / Doing / Done / Revision` status with live `%` progress. |
+| Finding one specific topic across 6 semesters and 1,000+ topics wastes valuable study time. | Instant Global Search finds any topic, unit, or subject across all 6 semesters in a second. |
+| PYQs and notes get lost in your phone gallery or accidentally deleted while clearing storage. | Private PYQ Vault keeps files permanently safe inside the app's private storage—even if deleted from your gallery. |
+| Calculating credit-weighted SGPA manually takes time and often leads to mistakes. | Enter `CIE / 25` and `ETE / 75` marks to see your live SGPA, percentage, grade, and exam countdown. |
+| Searching for PRSU notices, PYQs, or NDLI resources leads to scattered links and spam sites. | Verified official portals (`prsuniv.ac.in`, `prsuonline.com`, NDLI, SWAYAM/NPTEL) in one clean place. |
+
+---
+
+## Core Features
 
 <table>
   <tr>
-    <td width="64" align="center"><img src="./assets/matrix.png" width="42" alt="Matrix" /></td>
+    <td width="64" align="center"><img src="./assets/matrix.png" width="42" alt="Syllabus Matrix" /></td>
     <td>
-      <b>GRANULAR SEM I – VI SYLLABUS MATRIX</b><br/>
-      Track every <b>Subject &rarr; Unit &rarr; Topic</b> across <code>To-Do</code>, <code>Doing</code>, <code>Done</code>, and <code>Revision</code> states with real-time completion telemetry.
+      <b>Complete Sem I – VI Syllabus Tracker</b><br/>
+      Track every <b>Subject &rarr; Unit &rarr; Topic</b> across <code>To-Do</code>, <code>Doing</code>, <code>Done</code>, and <code>Revision</code> stages with real-time completion percentages.
     </td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="./assets/search.png" width="42" alt="Global Search" /></td>
     <td>
-      <b>ZERO-LAG GLOBAL SEARCH</b><br/>
-      Instant, debounced cross-semester search filtering all 1,089 topics, units, and subjects in real time without UI stutter.
+      <b>Instant Global Search</b><br/>
+      Search across all 1,089 topics, 140 units, and 28 subjects smoothly without lag.
     </td>
   </tr>
   <tr>
-    <td width="64" align="center"><img src="./assets/vault.png" width="42" alt="Private Vault" /></td>
+    <td width="64" align="center"><img src="./assets/vault.png" width="42" alt="Private PYQ Vault" /></td>
     <td>
-      <b>GALLERY-DELETE-PROOF PRIVATE PYQ VAULT</b><br/>
-      Store Previous Year Question Papers and notes in app-private internal storage (<code>Room DB</code>). Files remain permanently safe inside the app even if deleted from your phone's gallery, protected by an optional <b>4-digit SHA-256 PIN gate</b>, and open natively in your device's PDF/image viewer via <code>FileProvider</code>.
+      <b>Gallery-Delete-Proof Private PYQ Vault</b><br/>
+      Save Previous Year Question Papers (PDFs) and scanned notes inside the app's private internal storage. Even if you delete them from your phone's gallery to free up space, they remain safe inside the app and open directly in your phone's default PDF or image viewer.
     </td>
   </tr>
   <tr>
-    <td width="64" align="center"><img src="./assets/shild.png" width="42" alt="Verified Portals" /></td>
+    <td width="64" align="center"><img src="./assets/shild.png" width="42" alt="Official Portals" /></td>
     <td>
-      <b>VERIFIED OFFICIAL PORTALS</b><br/>
-      Spam-free direct shortcuts to official PRSU updates (<code>prsuniv.ac.in</code>), PYQ archives (<code>prsuonline.com</code>), NDLI, and SWAYAM/NPTEL.
+      <b>Verified Official Portals</b><br/>
+      Direct, spam-free shortcuts to official PRSU updates (<code>prsuniv.ac.in</code>), PYQ archives (<code>prsuonline.com</code>), NDLI, and SWAYAM/NPTEL.
     </td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="./assets/sgpa.png" width="42" alt="SGPA Predictor" /></td>
     <td>
-      <b>CREDIT-WEIGHTED SGPA PREDICTOR</b><br/>
-      Enter <code>CIE / 25</code> + <code>ETE / 75</code> marks per subject via direct input or steppers to calculate live credit-weighted SGPA, grade, and semester exam countdown.
+      <b>Credit-Weighted SGPA Predictor &amp; Exam Countdown</b><br/>
+      Enter your internal (<code>CIE / 25</code>) and external (<code>ETE / 75</code>) marks per subject to calculate your live credit-weighted SGPA, grade, and days remaining for exams.
     </td>
   </tr>
   <tr>
-    <td width="64" align="center"><img src="./assets/ui%20layers.png" width="42" alt="Themes & Planner" /></td>
+    <td width="64" align="center"><img src="./assets/ui%20layers.png" width="42" alt="Themes and Planner" /></td>
     <td>
-      <b>5 HANDCRAFTED THEMES, PLANNER & SAFE RESET</b><br/>
-      Includes a native <code>TimePicker</code> study planner, custom topic builder, 5 switchable themes (<i>Obsidian Glass, Clause Deck, Sage Frosted, Neo-Tactile, Indigo Light</i>), and a protected <b>Master Reset</b> that resets progress to <code>0%</code> while leaving your Private Vault and PIN untouched.
+      <b>5 Custom Themes, Daily Planner &amp; Safe Reset</b><br/>
+      Plan daily study tasks with a native time picker, add your own custom topics or notes, switch between 5 handcrafted themes (<i>Obsidian Glass, Clause Deck, Sage Frosted, Neo-Tactile, Indigo Light</i>), and use <b>Master Reset</b> to clear progress to <code>0%</code> without touching your Private Vault files.
     </td>
   </tr>
 </table>
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 ---
 
-## INTERFACE WALKTHROUGH & FEATURE GUIDE
+## App Screenshots & Walkthrough
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
       <img src="./assets/entry.jpg" width="215" alt="Welcome Screen" /><br/><br/>
-      <b>1. WELCOME &amp; IDENTITY</b><br/>
-      <sub>Features the custom 3D Liquid-Chrome Pulse Logo, NEP 2026–27 curriculum lock badge, an optional toggle to skip intro on future launches, and direct creator attribution.</sub>
+      <b>1. Welcome &amp; Quick Start</b><br/><br/>
+      Displays the 3D Pulse Logo and NEP 2026–27 edition badge. You can also turn on "Skip Intro" in settings to jump straight to the dashboard next time.
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="./assets/syllabus.jpg" width="215" alt="Syllabus & Search" /><br/><br/>
-      <b>2. SYLLABUS &amp; GLOBAL SEARCH</b><br/>
-      <sub>Switch seamlessly across Sem I–VI, filter topics by status (<code>To-Do</code>, <code>Doing</code>, <code>Done</code>, <code>Revision</code>) with Undo protection, and search all 1,089 topics instantaneously.</sub>
+      <img src="./assets/syllabus.jpg" width="215" alt="Syllabus and Global Search" /><br/><br/>
+      <b>2. Syllabus &amp; Global Search</b><br/><br/>
+      Switch between Sem I to Sem VI at the top. Filter topics by status (<code>To-Do</code>, <code>Doing</code>, <code>Done</code>, <code>Revision</code>), undo accidental taps, and search all 1,089 topics instantly.
     </td>
     <td width="33%" align="center" valign="top">
       <img src="./assets/pyq.jpg" width="215" alt="Private PYQ Vault" /><br/><br/>
-      <b>3. PRIVATE PYQ VAULT &amp; PORTALS</b><br/>
-      <sub>Import PDFs and scanned notes into gallery-delete-proof storage secured by an optional 4-digit PIN, alongside spam-free shortcuts to verified PRSU and NDLI portals.</sub>
+      <b>3. Private PYQ Vault &amp; Portals</b><br/><br/>
+      Import PDFs and notes into app-private storage that stays safe even if deleted from your gallery, alongside spam-free shortcuts to verified PRSU and NDLI portals.
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <img src="./assets/exam.jpg" width="215" alt="SGPA Predictor" /><br/><br/>
-      <b>4. CREDIT-WEIGHTED SGPA</b><br/>
-      <sub>Tap to enter or adjust internal (<code>CIE / 25</code>) and external (<code>ETE / 75</code>) marks per subject to simulate your credit-weighted SGPA, percentage, grade, and exam countdown.</sub>
+      <b>4. Credit-Weighted SGPA</b><br/><br/>
+      Tap any subject to enter or adjust internal (<code>CIE / 25</code>) and external (<code>ETE / 75</code>) marks. The app calculates your credit-weighted SGPA, percentage, grade, and exam countdown.
     </td>
     <td width="33%" align="center" valign="top">
       <img src="./assets/planner.jpg" width="215" alt="Study Planner" /><br/><br/>
-      <b>5. NATIVE STUDY PLANNER</b><br/>
-      <sub>Schedule daily study tasks linked to specific subjects using a native Android <code>TimePicker</code> dialog, complete with one-tap checkoffs and bulk cleanup.</sub>
+      <b>5. Daily Study Planner</b><br/><br/>
+      Create daily study tasks linked to specific subjects using the Android time picker. Check off completed tasks in one tap or clear finished items in bulk.
     </td>
     <td width="33%" align="center" valign="top">
       <img src="./assets/anlaytics.jpg" width="215" alt="Analytics Dashboard" /><br/><br/>
-      <b>6. TELEMETRY &amp; ANALYTICS</b><br/>
-      <sub>Real-time visual breakdown of overall semester completion, active priority study queue, and subject-by-subject readiness metrics.</sub>
+      <b>6. Progress &amp; Analytics</b><br/><br/>
+      See your overall semester completion at a glance, check your priority study queue, and compare completion rates across every subject.
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <img src="./assets/app_theme.jpg" width="215" alt="5 UI Themes" /><br/><br/>
-      <b>7. 5 HANDCRAFTED GLASS THEMES</b><br/>
-      <sub>Switch on the fly between Obsidian Glass, Clause Deck, Sage Frosted, Neo-Tactile, and Indigo Light themes to match your study environment.</sub>
+      <b>7. 5 Handcrafted UI Themes</b><br/><br/>
+      Switch anytime between Obsidian Glass, Clause Deck, Sage Frosted, Neo-Tactile, and Indigo Light to match your lighting and study preference.
     </td>
     <td width="33%" align="center" valign="top">
       <img src="./assets/custom_topic.jpg" width="215" alt="Custom Topic Builder" /><br/><br/>
-      <b>8. CUSTOM TOPICS &amp; NOTES</b><br/>
-      <sub>Extend any unit by adding your own custom syllabus topics or attaching personal revision notes directly where you need them.</sub>
+      <b>8. Custom Topics &amp; Notes</b><br/><br/>
+      Need to add an extra class topic or personal revision note? Add custom topics directly inside any unit and keep all your study points together.
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="./assets/settings.jpg" width="215" alt="Controls & Creator" /><br/><br/>
-      <b>9. SAFE MASTER RESET &amp; BIO</b><br/>
-      <sub>Clear study progress and exam marks back to <code>0%</code> safely without touching your Private Vault files, and inspect developer credentials.</sub>
+      <img src="./assets/settings.jpg" width="215" alt="Settings and Safe Reset" /><br/><br/>
+      <b>9. Safe Master Reset &amp; Settings</b><br/><br/>
+      Reset your syllabus progress and exam marks back to <code>0%</code> safely whenever you want—your Private PYQ Vault files remain completely untouched.
     </td>
   </tr>
 </table>
 
----
-
-## HOW TO USE THIS APP
-
-1. **Select Your Semester:** Launch the app, tap **Enter Dashboard**, and switch between **`Sem I` to `Sem VI`** at the top to load your exact PRSU NEP 2026–27 subjects.
-2. **Track & Filter Topics:** Tap any topic's status pill to cycle through `To-Do` &rarr; `Doing` &rarr; `Done` &rarr; `Revision`. Use the top search bar to find any topic across all 6 semesters instantly.
-3. **Secure Your PYQs:** Open the **PYQs** tab and tap **`+ Import PDF / Image`**. Your files are stored in app-private memory—you can safely delete them from your phone's gallery to save space, and tap any card inside the app to open it in your device's PDF viewer.
-4. **Plan & Predict Grades:** Add daily study goals in **Planner** using the native time picker, and enter your internal (`CIE`) + external (`ETE`) marks in **Exams** to track your predicted SGPA.
-5. **Reset Safely:** Tap the top-right **Reset** icon anytime you want to clear your study progress back to `0%`—your Private Vault files and PIN remain completely safe.
+<p align="right"><a href="#top">↑ Back to Top</a></p>
 
 ---
 
-## DIRECT INSTALLATION (ANDROID)
+## How to Use This App
 
-1. Tap the **[DIRECT DOWNLOAD APK (24.68 MB)](https://github.com)** badge above to download the installer directly to your phone.
-2. Open **`BCA-Syllabus-Tracker-v1.0.apk`** on your Android device and tap **Install** *(allow "Install from unknown sources" if prompted)*.
-3. Launch the app and start tracking offline.
+1. **Select Your Semester:** Open the app, tap **Enter Dashboard**, and choose your semester (`Sem I` to `Sem VI`) from the top bar. All official PRSU NEP 2026–27 subjects will load automatically.
+2. **Track Your Progress:** Open any subject and unit, then tap a topic's status pill to cycle through `To-Do` &rarr; `Doing` &rarr; `Done` &rarr; `Revision`. Made a mistake? Tap **Undo** right away.
+3. **Find Topics Quickly:** Use the top **Search Bar** to type any keyword and jump directly to that topic across all 6 semesters.
+4. **Save PYQs & Notes Safely:** Go to the **PYQs** tab and tap **`+ Import PDF / Image`**. Once imported, you can safely delete the original file from your phone's gallery to save space. Tap any saved card to open it in your phone's default viewer.
+5. **Plan Your Day:** Open the **Planner** tab, select a subject, pick a study time using the native clock picker, and add your daily goals.
+6. **Predict Your SGPA:** Open the **Exams** tab and enter your internal (`CIE / 25`) and expected external (`ETE / 75`) marks for each subject to see your live predicted SGPA and grade.
+7. **Customize & Reset:** Switch themes or add custom topics anytime. If you want a fresh start, tap the top-right **Reset** icon—it clears your study progress to `0%` while keeping your Private Vault files completely safe.
 
 ---
 
-## TECHNICAL STACK & BUILD SPECS
+## Download & Installation
+
+1. Tap **[DIRECT DOWNLOAD APK (24.68 MB)](https://github.com/ravindra-io/Bca-syllabus-tracker-prsu/releases/download/v1.0.0/BCA-Syllabus-Tracker-v1.0.apk)** to download the installer to your Android phone.
+2. Open **`BCA-Syllabus-Tracker-v1.0.apk`** from your Downloads folder and tap **Install**.
+3. If Android asks, allow **"Install from unknown sources"** for your browser or file manager.
+4. Launch the app and start tracking your semester offline.
+
+> **Safe to Install:** Because this app is shared directly on GitHub instead of the Play Store, Android may show a standard "unknown source" warning. The app is **100% offline**, requires **no login**, asks for **no unnecessary permissions**, and keeps all your data strictly on your own device.
+
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
+---
+
+## Tech Stack
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="155"><img src="./assets/Kotlin.png" width="46" alt="Kotlin" /><br/><b>Kotlin</b><br/><sub>v2.4.21 &bull; Coroutines</sub></td>
-      <td align="center" width="155"><img src="./assets/ui%20layers.png" width="46" alt="Jetpack Compose" /><br/><b>Jetpack Compose</b><br/><sub>BOM 2026.06.01</sub></td>
-      <td align="center" width="155"><img src="./assets/database%20storage.png" width="46" alt="Room DB" /><br/><b>Room SQLite</b><br/><sub>v2.7.0 &bull; KSP 2.3.14</sub></td>
+      <td align="center" width="180">
+        <img src="./assets/Kotlin.png" width="52" alt="Kotlin" /><br/><br/>
+        <b>Kotlin</b><br/>
+        <code>v2.4.21</code> &bull; Coroutines
+      </td>
+      <td align="center" width="180">
+        <img src="./assets/ui%20layers.png" width="52" alt="Jetpack Compose" /><br/><br/>
+        <b>Jetpack Compose</b><br/>
+        <code>BOM 2026.06.01</code>
+      </td>
+      <td align="center" width="180">
+        <img src="./assets/database%20storage.png" width="52" alt="Room DB" /><br/><br/>
+        <b>Room SQLite</b><br/>
+        <code>v2.7.0</code> &bull; KSP 2.3.14
+      </td>
+      <td align="center" width="180">
+        <img src="https://img.shields.io/badge/ANDROID-SDK-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK" /><br/><br/>
+        <b>Android SDK</b><br/>
+        <code>minSDK 24</code><br/>
+        <code>targetSDK 37</code>
+      </td>
+    </tr>
+  </table>
 
-Android SDK
-minSDK 24 • targetSDK 37
-• Build Tooling: AGP 9.1.1 • Gradle 9.3.1 • Java 11 Target • MVVM (ViewModel + StateFlow).
+  <br/>
 
-KNOWN LIMITATIONS (v1.0) & ROADMAP
+  <img src="https://img.shields.io/badge/ARCHITECTURE-MVVM_%2B_StateFlow-1A1A1A?style=flat-square&labelColor=000000" alt="MVVM" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/AGP-9.1.1-1A1A1A?style=flat-square&labelColor=000000" alt="AGP 9.1.1" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/GRADLE-9.3.1-1A1A1A?style=flat-square&logo=gradle&logoColor=white&labelColor=000000" alt="Gradle 9.3.1" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/JAVA-11_TARGET-1A1A1A?style=flat-square&labelColor=000000" alt="Java 11" />
+</div>
 
-Current v1.0 Transparency:
-• Debug-Signed Build: Released as a solo student-built debug-signed APK (v1.0).
-• Vault Storage Security: The 4-digit PIN is a UI-level lock (SHA-256 hash); stored files reside in app-private internal storage without file-level encryption at rest.
-• Local-Only Persistence: 100% offline with no cloud sync/backup yet—uninstalling the app clears local progress.
-• SGPA Averaging: Unentered subject marks default to 0, so predicted SGPA becomes accurate once all subjects in a semester have scores entered.
-Planned for v2.0:
-• Daily study streaks & consistency heatmap
-• JSON backup export & restore for study progress
-• Ongoing syllabus updates aligned with PRSU circulars
+---
 
-LICENSE & USAGE TERMS
+## Known Limitations (v1.0) & Roadmap
 
-Free for Personal & Educational Use Only (Non-Commercial License)
-• Free to Use: This application and its APK release are 100% free for all PRSU students and individuals for personal academic tracking and study purposes.
-• No Commercial Production or Redistribution: Commercial use, paid redistribution, rebranding, or deployment in third-party production products is strictly prohibited without explicit written permission from the author (Ravindra Yadav).
-ARCHITECTED & ENGINEERED BY RAVINDRA YADAV • DECEMBER 2026 • BCA UNDERGRADUATE, PRSU PRAYAGRAJ
+**Current v1.0 Notes:**
+* **Debug-Signed Build:** Released as a solo student-built debug-signed APK (`v1.0.0`).
+* **Private Vault Storage:** Files are saved inside the app's private internal storage so they stay safe even if deleted from your gallery, though there is no PIN lock or file encryption in v1.0 yet.
+* **Offline-Only Storage:** There is no cloud backup yet—uninstalling the app will erase your local progress and saved vault files.
+* **SGPA Calculation:** Subjects without entered marks default to `0`, so your predicted SGPA becomes accurate once you enter marks for all subjects in that semester.
+
+
+---
+
+## FAQ
+
+<details>
+  <summary><b>If I delete a PYQ photo or PDF from my phone gallery, will it get deleted from the app?</b></summary>
+  <br/>
+  No. When you import a file into the Private PYQ Vault, the app saves a copy inside its own private internal storage. You can safely delete the original file from your gallery to free up space.
+</details>
+
+<details>
+  <summary><b>Does this app require an internet connection?</b></summary>
+  <br/>
+  No. The entire syllabus, search, planner, SGPA predictor, and Private PYQ Vault work 100% offline. You only need internet if you tap the external links to open official PRSU, NDLI, or SWAYAM portals.
+</details>
+
+<details>
+  <summary><b>What happens if I uninstall the app?</b></summary>
+  <br/>
+  Since v1.0 stores all data locally on your device with no cloud sync, uninstalling the app will permanently remove your progress, notes, and saved PYQ files. Backup/restore is planned for v2.0.
+</details>
+
+<details>
+  <summary><b>Will Master Reset delete my saved PYQs?</b></summary>
+  <br/>
+  No. Master Reset only resets your syllabus progress and exam marks back to <code>0%</code>. Your Private PYQ Vault files stay completely untouched.
+</details>
+
+---
+
+## License
+
+This project is licensed under the terms specified in the [LICENSE](LICENSE) file in this repository.
+
+---
+
+<div align="center">
+
+<br/>
+
+<img src="./Pulse%20Metallic%20Icon.png" alt="Pulse Logo" width="80" />
+
+## Built by Ravindra Yadav
+
+*BCA Undergraduate &bull; Prof. Rajendra Singh (Rajju Bhaiya) University, Prayagraj*
+
+<br/>
+
+<a href="https://github.com/ravindra-io">
+  <img src="https://img.shields.io/badge/GITHUB-ravindra--io-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/ravindra-io/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Ravindra_Yadav-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/ravindra-io/Bca-syllabus-tracker-prsu/issues">
+  <img src="https://img.shields.io/badge/FEEDBACK-REPORT_ISSUE-1A1A1A?style=for-the-badge&logo=github&logoColor=white" alt="Report Issue" />
+</a>
+
+<br/><br/>
+
+If this app helps you stay organized for your PRSU BCA exams, consider giving the repository a **Star ⭐** on GitHub.
+
+<br/>
+
+<a href="#top"><b>↑ Back to Top</b></a>
+
+</div>
